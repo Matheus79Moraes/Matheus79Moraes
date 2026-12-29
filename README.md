@@ -1,17 +1,24 @@
 👋 Olá!
 
-Desenvolvedor de software com foco no ecossistema Java, atuando no desenvolvimento de aplicações backend, APIs REST e sistemas corporativos.
+Desenvolvedor de software com foco no ecossistema JavaScript, direcionado ao desenvolvimento de aplicações Full Stack, APIs REST e sistemas web.
 
-Possuo experiência na construção de soluções utilizando Java, Spring Boot, Spring Data JPA e bancos de dados relacionais, aplicando boas práticas de desenvolvimento para criar aplicações escaláveis, seguras e de fácil manutenção.
+Possuo experiência prática no desenvolvimento de projetos pontuais de automação utilizando JavaScript, aplicando lógica de programação na resolução de problemas operacionais.
 
-Busco desenvolver soluções robustas, priorizando desempenho, confiabilidade e manutenibilidade, sempre seguindo boas práticas de arquitetura e desenvolvimento de software.
+Busco desenvolver soluções robustas, priorizando desempenho, confiabilidade e manutenibilidade, sempre seguindo boas práticas de arquitetura e engenharia de software.
 
-Tecnologias
-Java
-Spring Boot
-Spring Data JPA
+Também exploro a integração de inteligência artificial no desenvolvimento de aplicações, buscando construir produtos e soluções para problemas reais.
+
+**Tecnologias e áreas de desenvolvimento**
+
+JavaScript
+React
+Node.js
+Express.js
 PostgreSQL
-Maven
-Gi
+SQL
+APIs REST
+Git e GitHub
+Engenharia de Software
+AI Engineering
 
 🔗 LinkedIn: https://www.linkedin.com/in/matheusmoraes66
