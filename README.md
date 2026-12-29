@@ -1,14 +1,14 @@
 👋 Olá!
 
-Desenvolvedor de software com foco no ecossistema JavaScript, direcionado ao desenvolvimento de aplicações Full Stack, APIs REST e sistemas web.
+Sou desenvolvedor de software com foco no desenvolvimento Full Stack.
 
-Possuo experiência prática no desenvolvimento de projetos pontuais de automação utilizando JavaScript, aplicando lógica de programação na resolução de problemas operacionais.
+Tenho experiência prática com JavaScript no desenvolvimento de soluções de automação para processos operacionais e direciono meu trabalho para a construção de aplicações web, integrando interfaces, APIs e bancos de dados.
 
-Busco desenvolver soluções robustas, priorizando desempenho, confiabilidade e manutenibilidade, sempre seguindo boas práticas de arquitetura e engenharia de software.
+No meu GitHub, você encontrará projetos que exploram diferentes aspectos do desenvolvimento de software, desde a construção de interfaces até a implementação de funcionalidades no backend e a integração com bancos de dados.
 
-Também exploro a integração de inteligência artificial no desenvolvimento de aplicações, buscando construir produtos e soluções para problemas reais.
+Também tenho interesse em inteligência artificial aplicada ao desenvolvimento de software, explorando como essa tecnologia pode ser incorporada à construção de aplicações e produtos digitais.
 
-**Tecnologias e áreas de desenvolvimento**
+### Tecnologias
 
 JavaScript
 React
